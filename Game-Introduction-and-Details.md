@@ -1,7 +1,9 @@
 **Basic Information**
+
 We created a slot machine game called “Fortune Frenzy.” The game includes three reels, each randomly selecting from eight different icons, all with equal probability. The reels spin at different speeds to give the effect of a real slot machine. The player can spin as many times as they want, and a win occurs when all three reels match.
 
 **Bet and Payout Details**
+
 Players can choose a bet amount up to $100. Two buttons allow them to increase or decrease their bet. After selecting the bet, the player presses another button to start the spin. They may change their bet at any time between spins.
 When the reels align, the payout depends on which icon appears:
 
@@ -19,4 +21,5 @@ The odds are as shown below:
 The current bet and payout are also shown on the screen for easy reference. 
 
 **Visual Effects**
+
 The game includes several visual elements to improve presentation. The title “Fortune Frenzy” features an animated rainbow wheel behind it. When the player wins, a clear “You Win!” message appears on the screen. The multiplier values are displayed in bright colors during normal gameplay and disappear once a winning result triggers the win message.
